@@ -6,8 +6,7 @@ class EqualSquaresViewController: UIViewController {
         let view = UIView()
         view.backgroundColor = .clear
         
-        // ✅ Обводка контейнера (тоньше)
-        view.layer.borderWidth = 3
+        view.layer.borderWidth = 4
         view.layer.borderColor = UIColor.systemGray4.cgColor
         
         return view
